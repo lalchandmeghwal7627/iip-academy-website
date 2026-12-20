@@ -1,127 +1,559 @@
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{background:#000;color:#343130;font-family:Arial,Helvetica,sans-serif}
-a{color:inherit;text-decoration:none}
-.topbar{background:#343130;color:#fff;padding:8px 20px}
-.top-inner{max-width:1170px;margin:auto;display:flex;justify-content:space-between;align-items:center;font-size:17px;font-weight:600}
-.top-inner span{display:flex;align-items:center;gap:12px}
-.top-inner img{width:22px;height:22px;object-fit:contain}
-.site-header{background:#fff}
-.header-inner{max-width:1170px;min-height:112px;margin:auto;display:flex;align-items:flex-end;justify-content:space-between;padding:10px 0}
-.brand img{width:160px;max-height:90px;object-fit:contain}
-.main-nav{display:flex;align-items:center;gap:27px;padding:0 5px 17px;font-size:18px;font-weight:600;white-space:nowrap}
-.main-nav a:hover,.main-nav a:focus{color:#00a8ec}
-.container{max-width:1170px;margin:0 auto;background:#f1f0ef;padding:16px}
-.page-section{scroll-margin-top:10px}
-.home-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:20px;align-items:start}
-.sidebar{background:#fff;padding:8px}
-.side-nav{display:flex;flex-direction:column;gap:8px;text-align:center;font-size:21px;font-weight:600}
-.side-nav a{background:#00a8ec;color:#fff;padding:10px 8px}
-.side-nav a:hover{background:#078fc4}
-.news-box{border:1px solid #ccc;border-radius:14px 14px 0 0;margin-top:20px;overflow:hidden;background:#fff}
-.news-box h2{background:#f6a800;color:#fff;text-align:center;font-size:27px;padding:13px;border-radius:12px 12px 0 0}
-.news-list{padding:8px 5px}
-.news-list p{display:flex;align-items:center;gap:9px;font-size:16px;margin:13px 5px;white-space:nowrap}
-.news-list img{width:17px;height:17px;border-radius:50%}
-.home-content{min-width:0}
-.hero-banner{display:block;width:100%;height:480px;object-fit:cover}
-.section-label{display:inline-block;background:#f1f0ef;color:#00a8ec;padding:13px 28px;font-size:24px;margin-top:5px}
-.home-course-list{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;padding:18px 14px 30px}
-.course-line{display:flex;align-items:center;gap:10px;font-size:19px}
-.course-line span{width:38px;height:38px;border-radius:50%;padding:7px;display:grid;place-items:center;flex:none}
-.course-line img{width:100%;height:100%;object-fit:contain}
-.orange{color:#e6611c}.orange span{background:#e6611c}
-.purple{color:#5e5da4}.purple span{background:#5e5da4}
-.red{color:#d60726}.red span{background:#d60726}
-.blue{color:#7bb1e0}.blue span{background:#7bb1e0}
-.greenblue{color:#308a7c}.greenblue span{background:#308a7c}
-.green{color:#89c222}.green span{background:#89c222}
-.work-section{padding:8px 0 24px}
-.work-section>h2{text-align:center;color:#00a8ec;font-size:30px;margin:10px 0 20px}
-.work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.work-card{height:240px;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;overflow:hidden;text-align:center}
-.work-card h3{position:relative;z-index:2;color:#fff;font-size:27px;line-height:1.25}
-.work-card img{position:absolute;bottom:0;left:14%;width:72%;height:68%;object-fit:contain;opacity:.8}
-.work-one{background:#bc486d}.work-two{background:#f075ae}.work-three{background:#de802b}.work-four{background:#ffd41d}
-.content-page{background:#fff;margin:0 0 18px;padding:12px 22px 28px}
-.page-heading{display:flex;justify-content:space-between;align-items:center;padding:8px 0 22px;border-bottom:1px solid #eee}
-.page-heading h1{font-size:30px;color:#222}
-.page-heading p{font-size:20px;color:#222;font-weight:600}
-.page-heading p a{color:#00a8ec}
-.about-copy{font-size:19px;line-height:1.55;display:flex;flex-direction:column;gap:14px;padding:20px 0}
-.why-title{font-size:24px;margin:6px 0 10px}
-.why-list{font-size:19px;line-height:1.65;padding-left:24px}
-.course-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px;padding:22px 0}
-.course-card{text-align:center}
-.course-card>div{height:160px;border-radius:15px 15px 0 0;display:grid;place-items:center}
-.course-card>div img{width:108px;height:108px;object-fit:contain;border:6px solid white;border-radius:50%;padding:16px}
-.course-card h3{height:82px;border:1px solid #ddd;display:grid;place-items:center;padding:10px;font-size:21px;font-weight:500}
-.c-orange>div{background:#e6611c}.c-blue>div{background:#7bb1e0}.c-purple>div{background:#5e5da4}.c-teal>div{background:#308a7c}.c-green>div{background:#89c222}.c-red>div{background:#d60726}
-.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 22px;padding:24px 0}
-.gallery-grid figure{overflow:hidden;text-align:center}
-.gallery-grid figure img{display:block;width:100%;height:190px;object-fit:cover;border-radius:8px 8px 0 0}
-.gallery-grid figcaption{background:#343130;color:#fff;font-size:21px;padding:14px;border-radius:0 0 8px 8px}
-.enquiry-form{max-width:720px;margin:20px auto;background:#00a8ec;padding:28px 44px;color:#fff;display:flex;flex-direction:column;font-size:20px}
-.enquiry-form>label{margin:8px 0}
-.enquiry-form input:not([type=radio]),.enquiry-form select,.enquiry-form textarea{width:100%;border:0;border-radius:5px;background:#fff;padding:12px;font:inherit;color:#222;margin-bottom:8px;outline-color:#343130}
-.enquiry-form fieldset{border:0;display:flex;align-items:center;gap:18px;margin:10px 0}
-.enquiry-form legend{float:left;margin-right:12px}
-.radio-label{display:flex;align-items:center;gap:5px}
-.enquiry-form button{background:#fff;border:0;border-radius:5px;padding:12px;font-size:20px;cursor:pointer;margin-top:12px}
-.enquiry-form button:hover{background:#e9e9e9}
-.contact-details{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:30px 0}
-.contact-item{display:flex;align-items:center;flex-direction:column;text-align:center;gap:20px;font-size:18px;line-height:1.6;padding:10px}
-.contact-item>img{width:145px;height:145px;object-fit:contain}
-.contact-item ul{list-style:none}
-.contact-item a{color:#00a8ec}
-.contact-item p{max-width:300px}
-.map-title{font-size:28px;margin:8px 0}
-.map-image{display:block;width:100%;max-height:460px;object-fit:cover;padding:10px 0}
-.footer{background:#343130;color:#fff}
-.footer-inner{max-width:1170px;margin:auto;padding:38px 20px;display:grid;grid-template-columns:1fr 2fr 1.2fr;gap:35px}
-.footer h2{font-size:27px;font-weight:500;margin-bottom:16px}
-.footer nav{display:flex;flex-direction:column;gap:10px;font-size:18px}
-.footer a:hover{color:#00a8ec}
-.footer p{font-size:18px;line-height:1.5;margin-bottom:8px}
-.training-links{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.footer-address{max-width:260px}
-.socials{display:flex;gap:12px;margin-top:18px}
-.socials img{width:32px;height:32px;object-fit:contain}
-@media(max-width:1000px){
- .header-inner{align-items:center;flex-direction:column;gap:14px}
- .main-nav{flex-wrap:wrap;justify-content:center;padding:8px;gap:15px}
- .home-layout{grid-template-columns:210px minmax(0,1fr)}
- .hero-banner{height:350px}
- .work-grid{grid-template-columns:repeat(2,1fr)}
- .footer-inner{grid-template-columns:1fr 1.5fr}
+* {
+    box-sizing: border-box
 }
-@media(max-width:700px){
- .top-inner{gap:10px;flex-direction:column;align-items:flex-start;font-size:14px}
- .container{padding:10px}
- .home-layout{grid-template-columns:1fr}
- .sidebar{order:2}
- .home-content{order:1}
- .hero-banner{height:auto;max-height:300px;object-fit:contain;background:#fff}
- .home-course-list{grid-template-columns:1fr}
- .work-grid{grid-template-columns:1fr 1fr;gap:10px}
- .work-card{height:190px}
- .work-card h3{font-size:21px}
- .course-cards,.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
- .gallery-grid figure img{height:140px}
- .page-heading{align-items:flex-start;gap:10px;flex-direction:column}
- .page-heading h1{font-size:26px}
- .page-heading p{font-size:17px}
- .content-page{padding:12px}
- .about-copy,.why-list{font-size:16px}
- .enquiry-form{padding:22px 18px}
- .contact-details{grid-template-columns:1fr}
- .footer-inner{grid-template-columns:1fr;gap:28px;padding:30px 22px}
+
+body {
+    margin: 0;
+    background: #000;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #343130
 }
-@media(max-width:420px){
- .main-nav{font-size:15px;gap:12px}
- .work-grid,.course-cards,.gallery-grid{grid-template-columns:1fr}
- .work-card{height:210px}
- .training-links{grid-template-columns:1fr 1fr;gap:10px}
- .footer h2{font-size:23px}
- .course-card>div{height:145px}
+
+.site {
+    max-width: 1170px;
+    margin: 0 auto;
+    background: #f1f0ef;
+    min-height: 100vh
+}
+
+.topbar {
+    height: 48px;
+    background: #343130;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 22px;
+    font-size: 17px;
+    font-weight: 600
+}
+
+.topbar div {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.topbar img {
+    max-height: 25px;
+    max-width: 25px;
+    object-fit: contain
+}
+
+.header {
+    background: #fff;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 12px 22px;
+    min-height: 105px
+}
+
+.logo {
+    width: 160px;
+    height: auto
+}
+
+.main-nav {
+    display: flex;
+    gap: 27px;
+    padding: 0 8px 12px
+}
+
+.main-nav a {
+    font-size: 19px;
+    font-weight: 600;
+    color: #222;
+    text-decoration: none
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #00a8ec
+}
+
+.layout {
+    display: flex;
+    gap: 20px;
+    margin: 16px;
+    background: #fff;
+    padding: 0 0 20px;
+    align-items: flex-start;
+    min-height: 470px
+}
+
+.sidebar {
+    width: 245px;
+    flex: 0 0 245px;
+    padding: 8px
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+.sidebar nav a {
+    background: #00a8ec;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 11px;
+    font-size: 20px;
+    font-weight: 600
+}
+
+.news {
+    border: 1px solid #ddd;
+    border-radius: 14px 14px 0 0;
+    margin-top: 22px;
+    overflow: hidden
+}
+
+.news h2 {
+    margin: 0;
+    background: #f5a623;
+    color: #fff;
+    text-align: center;
+    padding: 13px;
+    font-size: 27px
+}
+
+.news p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 13px;
+    font-size: 16px
+}
+
+.news p img {
+    width: 17px;
+    height: 17px;
+    border-radius: 50%
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 0 8px 15px
+}
+
+.pagehead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 12px
+}
+
+.pagehead h1 {
+    font-size: 29px;
+    margin: 0;
+    color: #343130
+}
+
+.crumb {
+    font-size: 21px;
+    font-weight: 600
+}
+
+.crumb a {
+    color: #00a8ec;
+    text-decoration: none
+}
+
+.crumb span {
+    color: #222
+}
+
+.banner {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    display: block
+}
+
+.section-title {
+    display: inline-block;
+    background: #f1f0ef;
+    color: #00a8ec;
+    font-size: 26px;
+    padding: 13px 28px;
+    margin: 12px 0 0
+}
+
+.home-courses {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 18px 15px 28px
+}
+
+.home-course {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 19px
+}
+
+.home-course img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    padding: 7px;
+    border-radius: 50%
+}
+
+.work-title {
+    text-align: center;
+    color: #00a8ec;
+    font-size: 30px;
+    margin: 15px 0
+}
+
+.work {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin: 16px
+}
+
+.work article {
+    height: 220px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    font-size: 27px;
+    font-weight: bold;
+    overflow: hidden
+}
+
+.work article img {
+    position: absolute;
+    bottom: 0;
+    left: 20%;
+    max-width: 65%;
+    max-height: 130px;
+    opacity: .55
+}
+
+.work article span {
+    z-index: 1
+}
+
+.page-copy {
+    padding: 12px 15px;
+    font-size: 19px;
+    line-height: 1.55
+}
+
+.page-copy p {
+    margin: 0 0 14px
+}
+
+.page-copy h2 {
+    font-size: 24px
+}
+
+.page-copy ol {
+    padding-left: 25px
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding: 18px
+}
+
+.course-card {
+    border: 1px solid #ddd;
+    text-align: center
+}
+
+.course-card .art {
+    height: 145px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px 16px 0 0
+}
+
+.course-card .art img {
+    width: 105px;
+    height: 105px;
+    object-fit: contain;
+    border: 5px solid #fff;
+    border-radius: 50%;
+    padding: 17px
+}
+
+.course-card h3 {
+    margin: 0;
+    min-height: 80px;
+    padding: 20px 10px;
+    font-size: 20px;
+    font-weight: 500
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    padding: 18px
+}
+
+.gallery figure {
+    margin: 0;
+    text-align: center
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 16/10;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0
+}
+
+.gallery figcaption {
+    background: #343130;
+    color: white;
+    margin-top: 4px;
+    padding: 14px;
+    font-size: 21px;
+    border-radius: 0 0 8px 8px
+}
+
+.form {
+    background: #00a8ec;
+    color: white;
+    padding: 28px 11%;
+    display: flex;
+    flex-direction: column;
+    font-size: 20px
+}
+
+.form label {
+    margin: 7px 0
+}
+
+.form input,
+.form select,
+.form textarea {
+    border: 0;
+    border-radius: 5px;
+    padding: 11px;
+    font: inherit;
+    color: #222;
+    margin-bottom: 8px
+}
+
+.form textarea {
+    min-height: 100px
+}
+
+.form .gender {
+    display: flex;
+    align-items: center;
+    gap: 10px
+}
+
+.form .gender input {
+    margin: 0
+}
+
+.form button {
+    border: 0;
+    border-radius: 5px;
+    padding: 12px;
+    background: white;
+    font-size: 19px;
+    margin-top: 12px;
+    cursor: pointer
+}
+
+.contact-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+    padding: 20px;
+    text-align: center;
+    flex-wrap: wrap
+}
+
+.contact-grid img {
+    height: 135px;
+    width: 135px;
+    object-fit: contain
+}
+
+.contact-grid p {
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 300px
+}
+
+.map-img {
+    width: 100%;
+    padding: 15px
+}
+
+.footer {
+    background: #343130;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.3fr;
+    gap: 35px;
+    padding: 35px 40px
+}
+
+.footer h2 {
+    font-size: 25px;
+    font-weight: 500;
+    margin: 0 0 15px
+}
+
+.footer nav {
+    display: flex;
+    flex-direction: column;
+    gap: 11px
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px
+}
+
+.footer a:hover {
+    text-decoration: underline
+}
+
+.footer p {
+    font-size: 17px;
+    line-height: 1.5
+}
+
+.training {
+    display: flex;
+    gap: 35px
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px
+}
+
+.social img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain
+}
+
+@media(max-width:850px) {
+    .header {
+        align-items: center;
+        flex-direction: column;
+        gap: 15px
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px
+    }
+
+    .layout {
+        flex-direction: column
+    }
+
+    .sidebar {
+        width: 100%;
+        flex: auto
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .news {
+        display: none
+    }
+
+    .content {
+        width: 100%
+    }
+
+    .banner {
+        height: auto
+    }
+
+    .work {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .cards,
+    .gallery {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media(max-width:540px) {
+    .topbar {
+        font-size: 12px;
+        padding: 0 8px
+    }
+
+    .topbar img {
+        max-width: 17px
+    }
+
+    .sidebar nav {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .home-courses,
+    .cards,
+    .gallery,
+    .work {
+        grid-template-columns: 1fr
+    }
+
+    .pagehead {
+        align-items: flex-start;
+        gap: 10px;
+        flex-direction: column
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        padding: 25px
+    }
+
+    .training {
+        flex-wrap: wrap
+    }
+
+    .form {
+        padding: 20px
+    }
+
+    .layout {
+        margin: 8px
+    }
+
+    .work article {
+        height: 180px
+    }
 }
